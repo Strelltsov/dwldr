@@ -38,3 +38,9 @@ ffprobe.exe
 *.wav
 *.part
 *.ytdl
+
+# Release working files and locally bundled third-party tools
+release-artifacts/
+.release-temp/
+.release-test/
+ffmpeg-release-essentials.zip
